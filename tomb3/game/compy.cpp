@@ -165,7 +165,7 @@ void CompyControl(short item_number)
 
 			if (compy->mood == ATTACK_MOOD)
 			{
-				if (info.angle && info.distance < 0x718E4)
+				if (info.ahead && info.distance < 0x718E4)
 				{
 					if (compys_attack_lara)
 					{
